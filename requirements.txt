@@ -1,0 +1,14 @@
+Open .env file using Notepad
+
+Repalce "Email@Gmail.com" with the email you want to use to mail
+
+Repalce "********************" with the password, not actual password generate an app password for your google account.
+
+----------------------------------------------------------------------------------------------------------
+
+How to Use
+
+1. Update the template as per you requirement
+2. fill the details in excel file
+3. Run the .bat file to send the Email
+

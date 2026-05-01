@@ -1,0 +1,9 @@
+Subject: Payment Reminder for {Name}
+
+Dear {Name},
+
+This is a friendly reminder that an amount of {Amount} is due on {Due Date}.
+Please ensure the payment is made by the deadline to avoid any inconvenience.
+
+Best regards,
+Finance Team
